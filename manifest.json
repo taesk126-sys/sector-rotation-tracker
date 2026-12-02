@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-02T04:34:42.964344+00:00",
- "git_commit": "243db4487a6db454365dac48f20fae62d88090c9",
+ "generated_utc": "2026-12-02T21:00:25.260535+00:00",
+ "git_commit": "1c3bf12d8b3a9d2d6f8a86d502a888cdbcb82b51",
  "python": "3.12.16",
  "sha256": {
-  "prices.csv": "ca678b8386c41a66520c7fb1f9faf3f64b86ebbccb795e9ebcdd0918c974055c",
-  "volume.csv": "d08d895acdb6ce8d5fa226dadeb59b55792c0bf939c1f10f06d8cf9e4831d736",
+  "prices.csv": "38d1fae1c8a94da2941bb7c1466048f650570e7fe4d48b2a67ae4e1bce2243eb",
+  "volume.csv": "237670583ad1c7642f8bbed4bef8103dc895b627fdff4f8a66a3715a25ddb0a0",
   "universe.json": "a311557d941ac76fb7d15c208235d9ec2751ac28c5288f98b1f4838f9e12c40c",
-  "metrics.json": "bc13b9cc0090d80847746a0d0a52e1c0e54bb6ac95f3e86c9c64f6145e405190",
-  "index.html": "14444f3a7081c57c0fabadbb2e5cca2f80c1c39e0ac4c16dc4bddc04bd26185a"
+  "metrics.json": "a780198349d99d0a4ea4a469052af0c22652dcbdedd90766fe7c5456bf666b91",
+  "index.html": "7fbeb3d20346c1493774379a7ebf2f93d70bf750925fc0b0ab499d68d04b41ff"
  },
- "asof": "2026-12-01"
+ "asof": "2026-12-02"
 }
